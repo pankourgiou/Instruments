@@ -1,0 +1,1 @@
+#This is python code for Instruments sales period 2020-2025. I used synthetic data to do this exercise of how many instruments were sold this period...from electric guitars, to drums, bass, keyboards...it's majorilly an exercise!! the data are synthetic but we use them since I didn't have the actual data in a way so that they are close to the truth..
